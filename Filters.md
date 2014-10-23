@@ -119,6 +119,36 @@ Allows you to add classes to the secondary sidebar. Usage is exactly the same as
 Allows you to add classes to a wrapper div that includes the content area and the primary sidebar. Particularty useful if you're trying to achieve a template that has 3 columns and you need to float the content and sidebar to the right. Usage is exactly the same as the [maera/section_class/primary](#maerasection_classprimary) action.
 
 ### maera/shells/available
+
+You can use this filter to add your own shell in the list of available shells so that users can select and activate it.
+
+Usage:
+
+```php
+<?php
+
+/**
+ * Include the shell
+ */
+function maera_shell_core_include( $shells ) {
+
+	// Add our shell to the array of available shells
+	$shells[] = array(
+		'value' => 'core',
+		'label' => 'Core',
+		'class' => 'Maera_Shell_Core',
+	);
+
+	return $shells;
+
+}
+add_filter( 'maera/shells/available', 'maera_shell_core_include' );
+
+?>
+```
+
+More info can be found on the [[Defining a shell]] page.
+
 ### maera/sidebar/footer
 ### maera/sidebar/primary
 ### maera/sidebar/secondary
