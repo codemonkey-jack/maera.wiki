@@ -15,6 +15,30 @@ This filter will add custom LESS and SASS to the compiler (depending on which on
 You may want to use this filter to define your own LESS variables, and add them to the compiler so your styles are compiled with the main stylesheet.
 
 ### maera/container_class
+
+This filter will change or add the class to the main container.
+You may want to use this filter to change the width of the container or to append a certain CSS class.
+
+Example:
+
+```php
+<?php
+function maera_container_class() {
+
+    $class_setting = get_theme_mod( 'my_theme_mod',1 );
+
+    if ( $class_setting  == 1){
+        $main_class = 'container'; // Bootstrap responsive fixed container class.
+    } else {
+        $main_class = 'container-fluid'; // Bootstrap fluid full-width container class.
+    }
+
+    return $main_class;
+
+}
+add_filter( 'maera/container_class', 'maera_container_class' );
+?>```
+
 ### maera/content_width
 ### maera/image/display
 ### maera/image/height
