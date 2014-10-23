@@ -23,7 +23,7 @@ Example:
 
 ```php
 <?php
-function maera_container_class() {
+function my_container_class() {
 
 	$class_setting = get_theme_mod( 'my_theme_mod',1 );
 
@@ -44,7 +44,38 @@ add_filter( 'maera/container_class', 'maera_container_class' );
 
 
 ### maera/content_width
+
+You may want to use this filter to change the default width of the container.
+
+Example:
+
+```
+function my_content_width() {
+
+	if ( ! isset( $content_width ) ) {
+		$content_width = 960;
+	}
+
+	return $content_width;
+
+}
+add_filter( 'maera/content_width', 'maera_' );
+```
+
 ### maera/image/display
+
+You may want to use this filter to hide or show featured images on certain post types.
+
+Example: enable featured images display on all post types except pages.
+
+```
+if ( is_page() ) {
+	add_filter( 'maera/image/display', '__return_false' );
+} else {
+	add_filter( 'maera/image/display', '__return_true' );
+}
+```
+
 ### maera/image/height
 ### maera/image/width
 ### maera/section_class/primary
