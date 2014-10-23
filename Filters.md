@@ -196,7 +196,41 @@ To disable caching:
 <?php add_filter( 'maera/styles/caching', '__return_false' ); ?>
 ```
 ### maera/stylesheet/url
+
+Changes the URL of the stylesheet to be loaded. You can use that if you're building your own shell to replace the default, empty stylesheet with your own.
+
+Usage:
+
+```php
+<?php
+
+function my_stylesheet_url() {
+	return get_stylesheet_directory_uri() . '/assets/style.css';
+}
+add_filter( 'maera/stylesheet/url', array( $this, 'my_stylesheet_url' ) );
+?>
+```
+
 ### maera/stylesheet/ver
+
+Changes the version of the stylesheet for cache custing.
+
+Usage:
+
+```php
+<?php
+
+/**
+ * Get the file modification time of our stylesheet
+ * and use it as the file version.
+ */
+function my_stylesheet_version() {
+	return filemtime( get_stylesheet_directory() . '/assets/style.css' );
+}
+add_filter( 'maera/stylesheet/url', array( $this, 'my_stylesheet_version' ) );
+?>
+```
+
 ### maera/timber/cache
 ### maera/title
 ### maera/widgets/class
