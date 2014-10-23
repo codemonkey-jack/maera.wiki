@@ -4,10 +4,6 @@ This filter will add items to the Admin Theme Options page.
 
 You may want to use this filter to add aditional options. However, theme specific customization options should use the customizer and not the options page.
 
-### maera_breadcrumb_trail
-### maera_breadcrumb_trail_args
-### maera_breadcrumb_trail_items
-### maera_breadcrumb_trail_get_bbpress_items
 ### maera/compiler
 
 This filter will add custom LESS and SASS to the compiler (depending on which one your shell is using - if it's using any).
@@ -149,9 +145,6 @@ add_filter( 'maera/shells/available', 'maera_shell_core_include' );
 
 More info can be found on the [[Defining a shell]] page.
 
-### maera/sidebar/footer
-### maera/sidebar/primary
-### maera/sidebar/secondary
 ### maera/styles
 
 If you need to add some custom CSS to your page, you can use this filter.
@@ -231,8 +224,16 @@ add_filter( 'maera/stylesheet/url', array( $this, 'my_stylesheet_version' ) );
 ?>
 ```
 
-### maera/timber/cache
-### maera/title
-### maera/widgets/class
-### maera/widgets/title/after
-### maera/widgets/title/before
+### Other filters (to be documented):
+* maera/sidebar/footer
+* maera/sidebar/primary
+* maera/sidebar/secondary
+* maera_breadcrumb_trail
+* maera_breadcrumb_trail_args
+* maera_breadcrumb_trail_items
+* maera_breadcrumb_trail_get_bbpress_items
+* maera/timber/cache
+* maera/title
+* maera/widgets/class
+* maera/widgets/title/after
+* maera/widgets/title/before
