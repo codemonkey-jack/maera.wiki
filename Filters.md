@@ -153,7 +153,48 @@ More info can be found on the [[Defining a shell]] page.
 ### maera/sidebar/primary
 ### maera/sidebar/secondary
 ### maera/styles
+
+If you need to add some custom CSS to your page, you can use this filter.
+
+Usage:
+
+```php
+<?php
+function custom_header_css( $styles ) {
+
+	$image_url = get_header_image();
+	if ( is_singular() && has_post_thumbnail() ) {
+		$image_array = wp_get_attachment_image_src( get_post_thumbnail_id(), 'full' );
+		$image_url = $image_array[0];
+	}
+
+	if ( empty( $image_url ) ) {
+		return $styles;
+	} else {
+		return $styles . '.page-header:before{ background: url("' . $url . '") no-repeat center center; }';
+	}
+
+}
+add_action( 'maera/styles', 'custom_header_css' );
+
+?>
+```
+
 ### maera/styles/caching
+
+Enables or disables caching of styles added using the [maera/styles](#maerastyles) action.
+
+To enable caching:
+
+```php
+<?php add_filter( 'maera/styles/caching', '__return_true' ); ?>
+```
+
+To disable caching:
+
+```php
+<?php add_filter( 'maera/styles/caching', '__return_false' ); ?>
+```
 ### maera/stylesheet/url
 ### maera/stylesheet/ver
 ### maera/timber/cache
