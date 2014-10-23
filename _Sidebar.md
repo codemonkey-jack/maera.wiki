@@ -1,4 +1,5 @@
 ### Shells
+* [[What is a Shell?]]
 * [[Building the shell Class]]
 * [[Defining a shell]]
 * [[Shell Macros]]
