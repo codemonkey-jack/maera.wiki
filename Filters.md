@@ -64,24 +64,36 @@ add_filter( 'maera/content_width', 'maera_' );
 ?>
 ```
 
-### maera/image/display
+### maera/image/height
 
-You may want to use this filter to hide or show featured images on certain post types.
+You may want to use this filter to change the height of featured images. This may be useful when creating fluid, concise layouts.
 
-Example: enable featured images display on all post types except pages.
+Example: Set the height of featured images to 200px
 
 ```php
 <?php
-if ( is_page() ) {
-	add_filter( 'maera/image/display', '__return_false' );
-} else {
-	add_filter( 'maera/image/display', '__return_true' );
+function my_featured_images_height() {
+	return 200;
 }
+add_action( 'maera/image/height', 'my_featured_images_height' );
 ?>
 ```
 
-### maera/image/height
 ### maera/image/width
+
+You may want to use this filter to change the width of featured images. This may be useful when creating fluid, concise layouts.
+
+Example: Set the width of featured images to 450px
+
+```php
+<?php
+function my_featured_images_width() {
+	return 450;
+}
+add_action( 'maera/image/height', 'my_featured_images_width' );
+?>
+```
+
 ### maera/section_class/primary
 ### maera/section_class/secondary
 ### maera/section_class/wrapper
