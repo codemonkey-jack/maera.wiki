@@ -1,9 +1,19 @@
 ### maera/admin/options
+
+This filter will add items to the Admin Theme Options page.
+
+You may want to use this filter to add aditional options. However, theme specific customization options should use the customizer and not the options page.
+
 ### maera_breadcrumb_trail
 ### maera_breadcrumb_trail_args
 ### maera_breadcrumb_trail_items
 ### maera_breadcrumb_trail_get_bbpress_items
 ### maera/compiler
+
+This filter will add custom LESS and SASS to the compiler (depending on which one your shell is using - if it's using any).
+
+You may want to use this filter to define your own LESS variables, and add them to the compiler so your styles are compiled with the main stylesheet.
+
 ### maera/container_class
 ### maera/content_width
 ### maera/image/display
