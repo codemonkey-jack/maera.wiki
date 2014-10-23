@@ -1,10 +1,3 @@
----
-layout: default
-title:  "Theme Supports"
-category: development
-tags: development
----
-
 When building your own shell, you can activate parts of the Maera framework using theme supports.  
 Theme supports provide functionality and classes that you can use in your shells without requiring you to write your own code, thus taking advantage of Maera's structure.  
 
