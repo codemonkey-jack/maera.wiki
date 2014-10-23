@@ -7,8 +7,7 @@ You will have to create a new file called `shell.html.twig` and Maera will autom
 You'll notice at some points that we include apply_filters and other WordPress-specific functions that don't normally exist on twig.
 We are able to do that because we use the [Timber Library](http://upstatement.com/timber/) to implement twig.
 
-Below you can see the definitions that we have for the Bootstrap shell:
-<script src="https://gist.github.com/aristath/463cd8f8bf7568707155.js"></script>
+You can see the definitions that we have for the Core Shell here: https://github.com/presscodes/maera/blob/master/core-shell/shell.html.twig
 
 You can simply copy-paste these to your own shell plugin and tweak them to suit your own needs.
 
