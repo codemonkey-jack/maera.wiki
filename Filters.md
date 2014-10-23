@@ -95,8 +95,29 @@ add_action( 'maera/image/height', 'my_featured_images_width' );
 ```
 
 ### maera/section_class/primary
+
+Allows you to add classes to the primary sidebar.
+
+Example:
+
+```php
+<?php
+function my_sidebar_primary_classes( $class ) {
+	return $class . ' primary col-sm-6 col-md-4 col-lg-3';
+}
+add_action( 'maera/section_class/primary', 'my_sidebar_primary_classes' );
+?>
+```
+
 ### maera/section_class/secondary
+
+Allows you to add classes to the secondary sidebar. Usage is exactly the same as the [maera/section_class/primary](#maerasection_classprimary) action.
+
 ### maera/section_class/wrapper
+
+
+Allows you to add classes to a wrapper div that includes the content area and the primary sidebar. Particularty useful if you're trying to achieve a template that has 3 columns and you need to float the content and sidebar to the right. Usage is exactly the same as the [maera/section_class/primary](#maerasection_classprimary) action.
+
 ### maera/shells/available
 ### maera/sidebar/footer
 ### maera/sidebar/primary
