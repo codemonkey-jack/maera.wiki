@@ -22,37 +22,26 @@ You can use the below actions to inject your content at any point in your theme 
 
 * maera/content/before
 * maera/content/after
-
 * maera/entry/meta
 * maera/entry/footer
-
 * maera/footer/before
 * maera/footer/start
 * maera/footer/content
 * maera/footer/end
 * maera/footer/after
-
 * maera/header/before
 * maera/header/after
-
 * maera/in_article/top
-
 * maera/in_loop/begin
 * maera/in_loop/end
-
 * maera/index/begin
 * maera/index/end
-
 * maera/main/before
 * maera/main/after
-
 * maera/page/after_content
 * maera/page/pre_content
-
 * maera/single/top
 * maera/single/pre_content
 * maera/single/after_content
-
 * maera/teaser/start
-
 * maera/wrap/before
