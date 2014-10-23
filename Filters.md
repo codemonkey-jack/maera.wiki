@@ -22,6 +22,7 @@ You may want to use this filter to change the width of the container or to appen
 Example:
 
 ```php
+
 <?php
 function maera_container_class() {
 
@@ -38,6 +39,7 @@ function maera_container_class() {
 }
 add_filter( 'maera/container_class', 'maera_container_class' );
 ?>```
+
 
 ### maera/content_width
 ### maera/image/display
