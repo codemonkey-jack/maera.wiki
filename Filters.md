@@ -25,15 +25,17 @@ Example:
 <?php
 function maera_container_class() {
 
-    $class_setting = get_theme_mod( 'my_theme_mod',1 );
+	$class_setting = get_theme_mod( 'my_theme_mod',1 );
 
-    if ( $class_setting  == 1){
-        $main_class = 'container'; // Bootstrap responsive fixed container class.
-    } else {
-        $main_class = 'container-fluid'; // Bootstrap fluid full-width container class.
-    }
+	if ( $class_setting  == 1 ) {
+		// Bootstrap responsive fixed container class.
+		$main_class = 'container';
+	} else {
+		// Bootstrap fluid full-width container class.
+		$main_class = 'container-fluid';
+	}
 
-    return $main_class;
+	return $main_class;
 
 }
 add_filter( 'maera/container_class', 'maera_container_class' );
