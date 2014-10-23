@@ -49,7 +49,8 @@ You may want to use this filter to change the default width of the container.
 
 Example:
 
-```
+```php
+<?php
 function my_content_width() {
 
 	if ( ! isset( $content_width ) ) {
@@ -60,6 +61,7 @@ function my_content_width() {
 
 }
 add_filter( 'maera/content_width', 'maera_' );
+?>
 ```
 
 ### maera/image/display
@@ -68,12 +70,14 @@ You may want to use this filter to hide or show featured images on certain post 
 
 Example: enable featured images display on all post types except pages.
 
-```
+```php
+<?php
 if ( is_page() ) {
 	add_filter( 'maera/image/display', '__return_false' );
 } else {
 	add_filter( 'maera/image/display', '__return_true' );
 }
+?>
 ```
 
 ### maera/image/height
