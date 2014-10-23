@@ -2,3 +2,4 @@
 * [[Building the shell Class]]
 * [[Defining a shell]]
 * [[Shell Macros]]
+* [[Adding custom templates (views) to our shell]]
