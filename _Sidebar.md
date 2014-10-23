@@ -1,6 +1,11 @@
+### Getting Started
+
+* [[Home]]
+* [[Theme Supports]]
+* [[What is a Shell?]]
+
 ### Shells
 
-* [[What is a Shell?]]
 * [[Building the shell Class]]
 * [[Defining a shell]]
 * [[Shell Macros]]
