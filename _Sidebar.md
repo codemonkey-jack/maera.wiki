@@ -10,6 +10,7 @@
 * [[Defining a shell]]
 * [[Shell Macros]]
 * [[Adding custom templates (views) to our shell]]
+* [[How to use shell macros]]
 
 ### Actions - Hooks
 
