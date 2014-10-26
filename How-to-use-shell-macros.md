@@ -17,8 +17,8 @@ shell.open_container(element, id, extra_classes, properties)
 ```
 **element**: can be any valid html element like `'div'`, `'section'` etc.  
 **id**: the HTML ID that will be assigned to your container.  
-**extra_classes** any CSS classes that will be assigned to your element.  
-**properties** any extra markup that you want to add like for example schema.org definitions.
+**extra_classes**: any CSS classes that will be assigned to your element.  
+**properties**: any extra markup that you want to add like for example schema.org definitions.
 
 ### close_container
 
@@ -28,4 +28,25 @@ syntax:
 
 ```twig
 shell.close_container(element)
+```
+**element**: can be any valid html element like `'div'`, `'section'` etc.  
+
+### open_row
+
+similar to [open_container](#open_container) but for rows instead of containers.
+
+Syntax:
+
+```twig
+shell.open_row(element, id, extra_classes, properties)
+```
+
+### close_row
+
+similar to [close_container](#close_container) but for rows instead of containers.
+
+Syntax:
+
+```twig
+shell.close_row(element)
 ```
