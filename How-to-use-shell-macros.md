@@ -13,9 +13,19 @@ Many frameworks require a container, so we're using this to open containers.
 syntax:
 
 ```twig
-open_container(element, id, extra_classes, properties)
+shell.open_container(element, id, extra_classes, properties)
 ```
 **element**: can be any valid html element like `div`, `section` etc.
 **id**: the HTML ID that will be assigned to your container.
 **extra_classes** any CSS classes that will be assigned to your element.
 **properties** any extra markup that you want to add like for example schema.org definitions.
+
+### close_container
+
+Closes the container element that `open_container` opens.
+
+syntax:
+
+```twig
+shell.close_container(element)
+```
