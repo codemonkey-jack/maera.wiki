@@ -3,7 +3,7 @@
 **It's a kick-ass open-minded theming framework.**
 
 It is completely open-source, licensed under the MIT license
-In its heart it uses the [*twig* templating engine](href="http://twig.sensiolabs.org/) and the WordPress Customizer.
+In its heart it uses the [twig templating engine](href="http://twig.sensiolabs.org/) and the WordPress Customizer.
 
 With Maera we're introducing the concept of theme **shells**.  An easy way to completely customize the theme with your own markup, css, scripts and functionality to meet your own needs!
 
