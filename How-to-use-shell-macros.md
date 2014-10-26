@@ -13,7 +13,7 @@ Many frameworks require a container, so we're using this to open containers.
 syntax:
 
 ```twig
-shell.open_container(element, id, extra_classes, properties)
+{{ shell.open_container(element, id, extra_classes, properties) }}
 ```
 **element**: can be any valid html element like `'div'`, `'section'` etc.  
 **id**: the HTML ID that will be assigned to your container.  
@@ -27,7 +27,7 @@ Closes the container element that `open_container` opens.
 syntax:
 
 ```twig
-shell.close_container(element)
+{{ shell.close_container(element) }}
 ```
 **element**: can be any valid html element like `'div'`, `'section'` etc.  
 
@@ -38,7 +38,7 @@ similar to [open_container](#open_container) but for rows instead of containers.
 Syntax:
 
 ```twig
-shell.open_row(element, id, extra_classes, properties)
+{{ shell.open_row(element, id, extra_classes, properties) }}
 ```
 
 ### close_row
@@ -48,5 +48,20 @@ similar to [close_container](#close_container) but for rows instead of container
 Syntax:
 
 ```twig
-shell.close_row(element)
+{{ shell.close_row(element) }}
 ```
+
+### open_col
+
+Creates columns defined by your CSS framework.
+
+Syntax:
+
+```twig
+{{ open_col(element, sizes, id, extra_classes, properties) }}
+```
+**element**: can be any valid html element like `'div'`, `'section'` etc. 
+**sizes** an array of sizes. example: `{mobile:12,tablet:6,medium:4,large:2}`. This will take care of breakpoints etc if the active shell is responsive using breakpoints. You could of course only define the medium size if you want using `{medium:6}`
+**id**: the HTML ID that will be assigned to your container.  
+**extra_classes**: any CSS classes that will be assigned to your element.  
+**properties**: any extra markup that you want to add like for example schema.org definitions.
