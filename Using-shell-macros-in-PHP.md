@@ -21,7 +21,6 @@ function maera_get_echo( $function ) {
 So in order to get the value of the buttons and pass them to the`example_filter` filter, you'll have to do the following:
 
 ```php
-<?php
 /**
  * Get the button classes from the edd-button-classes.twig file
  */
@@ -39,7 +38,6 @@ function add_button_class( $defaults ) {
 
 }
 add_filter( 'example_filter', 'add_button_class' );
-?>
 ```
 
 Don't forget to create the `button-classes.twig` file that you defined above!  
