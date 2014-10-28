@@ -42,7 +42,7 @@ add_filter( 'example_filter', 'add_button_class' );
 ?>
 ```
 
-DOo't forget to create the `button-classes.twig` file that you defined above!  
+Don't forget to create the `button-classes.twig` file that you defined above!  
 It should look something like this:
 
 ```twig
