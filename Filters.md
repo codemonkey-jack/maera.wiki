@@ -220,7 +220,7 @@ Usage:
 function my_stylesheet_version() {
 	return filemtime( get_stylesheet_directory() . '/assets/style.css' );
 }
-add_filter( 'maera/stylesheet/url', array( $this, 'my_stylesheet_version' ) );
+add_filter( 'maera/stylesheet/ver', array( $this, 'my_stylesheet_version' ) );
 ?>
 ```
 
@@ -233,7 +233,13 @@ add_filter( 'maera/stylesheet/url', array( $this, 'my_stylesheet_version' ) );
 * maera_breadcrumb_trail_items
 * maera_breadcrumb_trail_get_bbpress_items
 * maera/timber/cache
+* maera/timber/locations
 * maera/title
+* maera/teaser/mode
 * maera/widgets/class
 * maera/widgets/title/after
 * maera/widgets/title/before
+* maera/widgets/areas
+* maera/widgets/areas/values
+* maera/extra_widgets/{area}/{i}
+* maera/twig/replacements

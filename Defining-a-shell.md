@@ -10,7 +10,9 @@ File structure of a shell plugin:
 ├── views
 |   └── shell-specific templates
 ├── class-Maera_Example.php
-├── shell.html.twig
+├── macros
+|   └── our macros files go here. You can see the available macros here:
+|       https://github.com/presscodes/maera/tree/master/views/macros
 └── shell.php
 ```
 
