@@ -27,7 +27,7 @@ and then you can use it to open a row like this:
 ```
 The above will have this as a result:
 
-```
+```html
 <div class="g bg" id="content">
 ```
 
