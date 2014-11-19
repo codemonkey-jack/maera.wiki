@@ -101,5 +101,6 @@ Example scenario: A row that has a 3-column layout inside. The 1st column is hal
         <p>This column is 2/12 of the page/content width. That's too narrow and rarely used</p>
     </div>
 </div>
+```
 
-Though simplistic, this will allow you to have your content play nicely no matter which shell you're using. So you can be using Bootstrap now and foundation next month, or even purecss and your content and customizations will look nice wherever you are.
+Though the above example is pretty simplistic, it gives you an idea of how simple it is to implement these in your own templates. The great thing about them is that you can also use them **in your content**, so you can simply use them when using the WordPress content editor. This will allow you to have your content play nicely no matter which shell you're using. So you can be using [Bootstrap](http://getbootstrap.com/) now and [foundation](http://foundation.zurb.com/) next month, or even [purecss](http://purecss.io/) and your content and customizations will look nice wherever you are.
