@@ -68,6 +68,6 @@ To include this feature you can use
 
 You can include .less and .scss compilers if your shells requires it. If you do, then the [Compilers plugin](https://wordpress.org/plugins/lessphp/) will be required and downloaded on your site.
 To include this feature you can use  
-`add_theme_support( 'less-compiler' );`
-or
-`add_theme_support( 'sass-compiler' );`
+`add_theme_support( 'less-compiler' );`  
+or  
+`add_theme_support( 'sass-compiler' );`  
