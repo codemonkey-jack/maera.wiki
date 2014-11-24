@@ -9,12 +9,6 @@ In addition to the default [theme features](http://codex.wordpress.org/Theme_Fea
 
 function my_theme_supports() {
 
-	// Add Kirki
-	add_theme_support( 'kirki' );
-
-	// Add retina support
-	add_theme_support( 'retina' );
-
 	// Add color calculations support
 	// Please note that this uses the 'jetpack_color' class.
 	// More info on that class here: https://github.com/Automattic/jetpack/blob/master/_inc/lib/class.color.php
@@ -34,19 +28,6 @@ add_action( 'after_setup_theme', 'my_theme_supports' );
 
 You can find the list of theme_supports provided by Maera below:
 
-## Kirki
-
-[Kirki](http://kirki.org) is a wrapper for the WordPress customizer, making it easier for you to write your own customizer options and extend the default functionality.  
-To enable kirki support and include the kirki framework you can use  
-`add_theme_support( 'kirki' );`  
-If the [kirki plugin](https://wordpress.org/plugins/kirki/) plugin is not installed on the user's site, then we include this from inside the theme to reduce dependencies. 
-
-## Retina
-
-When you add theme support for retina images, the image resizing script will create some additional images with the suffix **@2x** and also enqueue the [retina.js script](http://imulus.github.io/retinajs/) script.
-To enable retina support you can use  
-`add_theme_support( 'retina' );`
-
 ## Color calculations
 
 If you need to do some color calculations performed, you can use Jetpack's color calculations class. If [Jetpack](https://wordpress.org/plugins/jetpack/) is not installed, then we include this class on the theme core to reduce dependencies.  
@@ -62,6 +43,6 @@ To include this feature you can use
 
 ## Site Logo
 
-Maera includes [Automattic's site-logo plugin](https://github.com/Automattic/site-logo). This way we're trying to standardize site logos usage across all shells. More documentation on this can be found on the [plugin's repository](https://github.com/Automattic/site-logo).
+Maera uses [JetPack's site-logo addon](http://jetpack.me/support/site-logo/). This way we're trying to standardize site logos usage across all shells.  
 To include this feature you can use  
 `add_theme_support( 'site-logo' );`
