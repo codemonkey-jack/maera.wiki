@@ -20,6 +20,15 @@ function my_theme_supports() {
 	// Add site-logo support
 	add_theme_support( 'site-logo' );
 
+	// Add breadcrumbs support
+	add_theme_support( 'breadcrumbs' );
+
+	// Add Less Compiler support
+	add_theme_support( 'less_compiler' )
+
+	// Add SASS/SCSS Compiler support
+	add_theme_support( 'sass_compiler' )
+
 }
 add_action( 'after_setup_theme', 'my_theme_supports' );
 
@@ -46,3 +55,19 @@ To include this feature you can use
 Maera uses [JetPack's site-logo addon](http://jetpack.me/support/site-logo/). This way we're trying to standardize site logos usage across all shells.  
 To include this feature you can use  
 `add_theme_support( 'site-logo' );`
+
+
+## Breadcrumbs
+
+When you add support for breadcrumbs, the [Breadcrumb-Trail](https://wordpress.org/plugins/breadcrumb-trail/) plugin is required to be downloaded. You can then use the plugin's arguments to configure it following the [instructions here](https://github.com/justintadlock/breadcrumb-trail#usage).  
+To include this feature you can use  
+`add_theme_support( 'breadcrumbs' );`
+
+
+## Compilers
+
+You can include .less and .scss compilers if your shells requires it. If you do, then the [Compilers plugin](https://wordpress.org/plugins/lessphp/) will be required and downloaded on your site.
+To include this feature you can use  
+`add_theme_support( 'less-compiler' );`
+or
+`add_theme_support( 'sass-compiler' );`
