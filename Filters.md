@@ -213,3 +213,13 @@ add_filter( 'maera/stylesheet/ver', array( $this, 'my_stylesheet_version' ) );
 * maera/widgets/class
 * maera/widgets/title/after
 * maera/widgets/title/before
+* maera/plugins/required
+* maera/twig/placeholders
+* maera/templates
+* maera/template/plugin_compatibility
+* maera/timber/context
+* maera/timber/locations/roots
+* maera/timber/locations
+* maera/sidebar_template
+* maera/admin/tabs
+* maera/section_class/content
