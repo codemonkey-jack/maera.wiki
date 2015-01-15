@@ -1,3 +1,11 @@
+# What Shells are
+
+Shells can be built as plugins and allow you to completely custom-code your own theme, overriding the default templates of the theme as well as its stylesheets and other scripts.
+
+The default templates of the theme already include a lot of hooks and actions you can use, allowing for a sane markup, SEO-optimization and easy to modify using a [shell macros](/docs/shells/macros/) file.
+
+# Building a Shell
+
 Maera makes it easy to create new shells.
 
 The recommended method to create a new shell is by writing a custom WordPress plugin.
