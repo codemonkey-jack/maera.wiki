@@ -10,6 +10,7 @@ This action is run when the admin page is saved.
 An example usage is when we import the customizer options in a shell that uses a compiler. In that case, when we perform the import we may want to trigger the shell's compiler so that the stylesheets get re-generated, caches dumped etc.
 
 `maera/shell/include_modules`
+
 This action is run when the shell is being initialized.
 
 # Content-injecting actions
