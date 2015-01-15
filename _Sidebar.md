@@ -6,8 +6,7 @@
 
 ### Shells
 
-* [[Building the shell Class]]
-* [[Defining a shell]]
+* [[Building a shell]]
 * [[Adding custom templates (views) to our shell]]
 * [[How to use shell macros]]
 * [[Using shell macros in PHP]]
