@@ -70,15 +70,6 @@ class Maera_Example_Shell {
 			define( 'MAERA_SHELL_PATH', dirname( __FILE__ ) );
 		}
 
-		// Define our compiler.
-		$compiler = null;
-
-		// Enqueue the scripts
-		add_action( 'wp_enqueue_scripts', array( $this, 'scripts' ), 110 );
-
-		// Add the shell Timber modifications
-		add_filter( 'timber_context', array( $this, 'timber_extras' ) );
-
 	}
 
 	/**
@@ -91,36 +82,6 @@ class Maera_Example_Shell {
 		}
 
 		return self::$instance;
-	}
-
-	/**
-	 * Register all scripts and additional stylesheets (if necessary).
-	 */
-	function scripts() {
-
-		wp_register_style( 'example-css', MAERA_EXAMPLE_SHELL_URL . '/assets/css/style.css' );
-		wp_enqueue_style( 'example-css' );
-
-		wp_register_script( 'example-js', MAERA_EXAMPLE_SHELL_URL . '/assets/js/main.js', false, null, false );
-		wp_enqueue_script( 'example-js' );
-
-	}
-
-	/**
-	 * Timber extras.
-	 * Include any customisations that our shell requires to handle our twig template files.
-	 */
-	function timber_extras( $data ) {
-
-		$data['singular']['image']['switch'] = true;
-		$data['singular']['image']['width']  = 550;
-		$data['singular']['image']['height'] = 300;
-
-		$data['archives']['image']['switch'] = true;
-		$data['archives']['image']['width']  = 550;
-		$data['archives']['image']['height'] = 300;
-
-		return $data;
 	}
 
 }
