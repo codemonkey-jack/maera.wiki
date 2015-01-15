@@ -3,6 +3,7 @@
 * [[Home]]
 * [[Theme Supports]]
 * [[What is a Shell?]]
+* [[Templating]]
 
 ### Shells
 
