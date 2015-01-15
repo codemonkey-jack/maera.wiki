@@ -35,8 +35,12 @@ In addition, we also have shortcode-like syntax that can be entered wherever you
 
 `[maera_grid_container_open]` - opens a container div  
 `[maera_grid_container_close]` - closes a container div  
+`[maera_grid_container_class]` - the class of the container
+
 `[maera_grid_row_open]` - open a row div  
 `[maera_grid_row_close]` - closes a row div  
+`[maera_grid_row_class]` - the class of the row
+
 `[maera_grid_col_1]` - the column classes for width 1/12  
 `[maera_grid_col_2]` - the column classes for width 2/12  
 `[maera_grid_col_3]` - the column classes for width 3/12  
@@ -49,36 +53,43 @@ In addition, we also have shortcode-like syntax that can be entered wherever you
 `[maera_grid_col_10]` - the column classes for width 10/12  
 `[maera_grid_col_11]` - the column classes for width 11/12  
 `[maera_grid_col_12]` - the column classes for width 12/12  
+
 `[maera_button_default_extra_small]` - classes for default, extra-small buttons  
 `[maera_button_default_small]` - classes for default, small buttons  
 `[maera_button_default_medium]` - classes for default, medium buttons  
 `[maera_button_default_large]` - classes for default, large buttons  
 `[maera_button_default_extra_large]` - classes for default, extra-large buttons  
+
 `[maera_button_primary_extra_small]` - classes for primary, extra-small buttons  
 `[maera_button_primary_small]` - classes for primary, small buttons  
 `[maera_button_primary_medium]` - classes for primary, medium buttons  
 `[maera_button_primary_large]` - classes for primary, large buttons  
 `[maera_button_primary_extra_large]` - classes for primary, extra-large buttons  
+
 `[maera_button_success_extra_small]` - classes for success, extra-small buttons  
 `[maera_button_success_small]` - classes for success, small buttons  
 `[maera_button_success_medium]` - classes for success, medium buttons  
 `[maera_button_success_large]` - classes for success, large buttons  
 `[maera_button_success_extra_large]` - classes for success, extra-large buttons  
+
 `[maera_button_info_extra_small]` - classes for info, extra-small buttons  
 `[maera_button_info_small]` - classes for info, small buttons  
 `[maera_button_info_medium]` - classes for info, medium buttons  
 `[maera_button_info_large]` - classes for info, large buttons  
 `[maera_button_info_extra_large]` - classes for info, extra-large buttons  
+
 `[maera_button_warning_extra_small]` - classes for warning, extra small buttons  
 `[maera_button_warning_small]` - classes for warning, small buttons  
 `[maera_button_warning_medium]` - classes for warning, medium buttons  
 `[maera_button_warning_large]` - classes for warning, large buttons  
 `[maera_button_warning_extra_large]` - classes for warning, extra-large buttons  
+
 `[maera_button_danger_extra_small]` - classes for danger, extra-small buttons  
 `[maera_button_danger_small]` - classes for danger, small buttons  
 `[maera_button_danger_medium]` - classes for danger, medium buttons  
 `[maera_button_danger_large]` - classes for danger, large buttons  
 `[maera_button_danger_extra_large]` - classes for danger, extra-large buttons  
+
 `[maera_button_link_extra_small]` - classes for link, extra-small buttons  
 `[maera_button_link_small]` - classes for link, small buttons  
 `[maera_button_link_medium]` - classes for link, medium buttons  
@@ -88,7 +99,7 @@ In addition, we also have shortcode-like syntax that can be entered wherever you
 Example scenario: A row that has a 3-column layout inside. The 1st column is half the width of the page, the 2nd column is a 3rd of the page width and the 3rd column is 1 6th of the page width. The 1st and 2nd columns also have a button in them:  
 
 ```html
-<div class="[maera_grid_row_open]">
+<div class="[maera_grid_row_class]">
     <div class="[maera_grid_col_6]">
         <p>This column has a width of 6/12 (half the page/content)</p>
         <a class="[maera_button_success_small]" href="#">small green button</a>
@@ -103,4 +114,4 @@ Example scenario: A row that has a 3-column layout inside. The 1st column is hal
 </div>
 ```
 
-Though the above example is pretty simplistic, it gives you an idea of how simple it is to implement these in your own templates. The great thing about them is that you can also use them **in your content**, so you can simply use them when using the WordPress content editor. This will allow you to have your content play nicely no matter which shell you're using. So you can be using [Bootstrap](http://getbootstrap.com/) now and [foundation](http://foundation.zurb.com/) next month, or even [purecss](http://purecss.io/) and your content and customizations will look nice wherever you are.
+Though the above example is pretty simplistic, it gives you an idea of how simple it is to implement these in your own templates. The great thing about them is that you can also use them **in your content**, so you can simply use them when using the WordPress content editor. This will allow you to have your content play nicely no matter which shell you're using. So you can be using [Bootstrap](http://getbootstrap.com/) now and [foundation](http://foundation.zurb.com/) next month, or even [purecss](http://purecss.io/) and your content and customisations will look nice wherever you are.
