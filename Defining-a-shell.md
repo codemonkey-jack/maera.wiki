@@ -2,12 +2,9 @@ Maera makes it easy to create new shells.
 
 The recommended method to create a new shell is by writing a custom WordPress plugin.
 
-The first step will be to create our main plugin file. In this case we will call this file shell.php  
-It would be best if you could keep the same file structure in your own shells to ensure better consistency.
-
+The first step will be to create our main plugin file. In this case we will call this file `shell.php` and add the following code in it:
 
 ```php
-
 <?php
 /*
 Plugin Name:         Example Shell
@@ -19,9 +16,6 @@ Author URI:          http://example.com
 
 define( 'MAERA_EXAMPLE_SHELL_URL', plugins_url( '', __FILE__ ) );
 define( 'MAERA_EXAMPLE_SHELL_PATH', dirname( __FILE__ ) );
-
-// Include our shell class.
-require_once MAERA_EXAMPLE_SHELL_PATH . '/class-Maera_Example.php';
 
 /**
  * Include the shell
@@ -58,7 +52,7 @@ add_filter( 'maera/shells/available', 'maera_shell_bootstrap_include' );
 /**
  * The Shell
  */
-class Maera_Example {
+class Maera_Example_Shell {
 
 	private static $instance;
 
@@ -133,4 +127,5 @@ class Maera_Example {
 ?>
 ```
 
-You can extend that class and create your own methods and functions.
+You can extend that class and create your own methods and functions but the above code is the bare minimum to create and use a new shell. 
+From that point on it's all up to your inspiration!
