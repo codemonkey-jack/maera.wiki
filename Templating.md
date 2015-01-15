@@ -104,7 +104,8 @@ sidebar-{post-ID}.twig, sidebar-page.twig, sidebar-single.twig, sidebar.twig
 ## The stucture of a rendered page
 
 We divided the pages in sub-files in ordet to make them more modular. 
-You can see the usual workflow on the diagram below:
+You can see the twig file template parts on the below diagram:
+![Twig Template Parts](https://press.codes/wp-content/uploads/template-structure.png)
 
 ## Post properties in twig files
 
