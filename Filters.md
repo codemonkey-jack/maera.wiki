@@ -4,12 +4,6 @@ This filter will add items to the Admin Theme Options page.
 
 You may want to use this filter to add aditional options. However, theme specific customization options should use the customizer and not the options page.
 
-### maera/compiler
-
-This filter will add custom LESS and SASS to the compiler (depending on which one your shell is using - if it's using any).
-
-You may want to use this filter to define your own LESS variables, and add them to the compiler so your styles are compiled with the main stylesheet.
-
 ### maera/container_class
 
 This filter will change or add the class to the main container.
@@ -173,21 +167,6 @@ add_action( 'maera/styles', 'custom_header_css' );
 ?>
 ```
 
-### maera/styles/caching
-
-Enables or disables caching of styles added using the [maera/styles](#maerastyles) action.
-
-To enable caching:
-
-```php
-<?php add_filter( 'maera/styles/caching', '__return_true' ); ?>
-```
-
-To disable caching:
-
-```php
-<?php add_filter( 'maera/styles/caching', '__return_false' ); ?>
-```
 ### maera/stylesheet/url
 
 Changes the URL of the stylesheet to be loaded. You can use that if you're building your own shell to replace the default, empty stylesheet with your own.
@@ -228,18 +207,9 @@ add_filter( 'maera/stylesheet/ver', array( $this, 'my_stylesheet_version' ) );
 * maera/sidebar/footer
 * maera/sidebar/primary
 * maera/sidebar/secondary
-* maera_breadcrumb_trail
-* maera_breadcrumb_trail_args
-* maera_breadcrumb_trail_items
-* maera_breadcrumb_trail_get_bbpress_items
-* maera/timber/cache
 * maera/timber/locations
 * maera/title
 * maera/teaser/mode
 * maera/widgets/class
 * maera/widgets/title/after
 * maera/widgets/title/before
-* maera/widgets/areas
-* maera/widgets/areas/values
-* maera/extra_widgets/{area}/{i}
-* maera/twig/replacements
