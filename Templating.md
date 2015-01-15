@@ -30,15 +30,7 @@ You can keep your `.twig` files in the root of your child theme, or a `/views` f
 <tr>
 <th>Author Archives</th>
 <td>
-author-{nicename}.twig
-
-author-{ID}.twig
-
-author.twig
-
-archive.twig
-
-index.twig
+author-{nicename}.twig, author-{ID}.twig, author.twig, archive.twig, index.twig
 </td>
 <td>
 sidebar.twig
@@ -47,134 +39,64 @@ sidebar.twig
 <tr>
 <th>Category Archives</th>
 <td>
-category-{slug}.twig
-
-category-{ID}.twig
-
-category.twig
-
-archive.twig
-
-index.twig
+category-{slug}.twig, category-{ID}.twig, category.twig, archive.twig, index.twig
 </td>
 <td>
-sidebar-category-{term_id}.twig
-
-sidebar-category.twig
-
-sidebar.twig
+sidebar-category-{term_id}.twig, sidebar-category.twig, sidebar.twig
 </td>
 </tr>
 <tr>
 <th>Custom Post Type Archives</th>
 <td>
-archive-{post_type}.twig
-
-archive.twig
-
-index.twig
+archive-{post_type}.twig, archive.twig, index.twig
 </td>
 <td>
-sidebar-archive-{post_type}.twig
-
-sidebar.twig
+sidebar-archive-{post_type}.twig, sidebar.twig
 </td>
 </tr>
 <tr>
 <th>Custom Taxonomy Archives</th>
 <td>
-taxonomy-{term}.twig
-
-taxonomy-{taxonomy}.twig
-
-archive.twig
-
-index.twig
+taxonomy-{term}.twig, taxonomy-{taxonomy}.twig, archive.twig, index.twig
 </td>
 <td>
-sidebar-term-{term_id}.twig
-
-sidebar-taxonomy-{taxonomy}.twig
-
-sidebar-taxonomy.twig
-
-sidebar.twig
+sidebar-term-{term_id}.twig, sidebar-taxonomy-{taxonomy}.twig, sidebar-taxonomy.twig, sidebar.twig
 </td>
 </tr>
 <tr>
 <th>Date Archives</th>
 <td>
-date.twig
-
-archive.twig
-
-index.twig
+date.twig, archive.twig, index.twig
 </td>
 <td>
-sidebar-date.twig
-
-sidebar.twig
+sidebar-date.twig, sidebar.twig
 </td>
 </tr>
 <tr>
 <th>Tag Archives</th>
 <td>
-tag-{slug}.twig
-
-tag-{ID}.twig
-
-tag.twig
-
-archive.twig
-
-index.twig
+tag-{slug}.twig, tag-{ID}.twig, tag.twig, archive.twig, index.twig
 </td>
 <td>
-sidebar-tag-{term_id}.twig
-
-sidebar-tag.twig
-
-sidebar.twig
+sidebar-tag-{term_id}.twig, sidebar-tag.twig, sidebar.twig
 </td>
 </tr>
 <tr>
 <th>Single Post</th>
 <td>
-single-post.twig
-
-single.twig
-
-index.twig
+single-post.twig, single.twig, index.twig
 </td>
 <td>
-sidebar-{post-ID}.twig
-
-sidebar-post.twig
-
-sidebar-single.twig
-
-sidebar.twig
+sidebar-{post-ID}.twig, sidebar-post.twig, sidebar-single.twig, sidebar.twig
 </td>
 </tr>
 <tr>
 <th>Single Page</th>
 <td>
-page-{slug}.twig
-
-page-{ID}.twig
-
-page.twig
-
-index.twig
+page-{slug}.twig, page-{ID}.twig, page.twig, index.twig
 </td>
 <td>
-sidebar-{post-ID}.twig
-
-sidebar-page.twig
-
-sidebar-single.twig
-
-sidebar.twig
+sidebar-{post-ID}.twig, sidebar-page.twig, sidebar-single.twig, sidebar.twig
 </td>
 </tr>
 </table>
