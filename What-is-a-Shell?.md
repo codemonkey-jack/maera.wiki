@@ -5,7 +5,6 @@ The default templates of the theme already include a lot of hooks and actions yo
 If needed, you can override the default templates by [adding your own template views](/docs/shells/views/).
 If you would like to learn more about Shells, you can read the docs below:
 
-* [[Building the shell Class]]
-* [[Defining a shell]]
+* [[Building a shell]]
 * [[Shell Macros]]
 * [[Adding custom templates (views) to our shell]]
