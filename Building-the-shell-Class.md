@@ -1,15 +1,21 @@
-Our main shell class will contain all the functionality of our shell. We will be loading our stylesheets, sripts and anything else required by our shell here.
+Our main shell class will contain all the functionality of our shell. 
+We will be loading our stylesheets, scripts and anything else required by our shell here.
 
 ```php
 <?php
 
 /**
-* The Shell
-*/
+ * The Shell
+ */
 class Maera_Framework_Core {
 
 	private static $instance;
 
+	/**
+	 * Add any actions & filters we may be using.
+	 * This is where you'll probably be executing any custom functions that you add to this class.
+	 * These are executed as soon as the class is instantiated.
+	 */
 	private function __construct() {
 
 		do_action( 'maera/shell/include_modules' );
@@ -31,7 +37,8 @@ class Maera_Framework_Core {
 	}
 
 	/**
-	 * This is required to instantianate our shell
+	 * This is required to instantiate our shell.
+	 * CAUTION, DO NOT DELETE THIS FUNCTION.
 	 */
 	public static function get_instance() {
 		if ( null == self::$instance ) {
@@ -42,7 +49,7 @@ class Maera_Framework_Core {
 	}
 
 	/**
-	 * Register all scripts and additional stylesheets (if necessary)
+	 * Register all scripts and additional stylesheets (if necessary).
 	 */
 	function scripts() {
 
@@ -56,6 +63,7 @@ class Maera_Framework_Core {
 
 	/**
 	 * Timber extras.
+	 * Include any customisations that our shell requires to handle our twig template files.
 	 */
 	function timber_extras( $data ) {
 
@@ -74,9 +82,4 @@ class Maera_Framework_Core {
 ?>
 ```
 
-The above contains the basics of a shell and is just an example.
-
-**Lines 10-28:** Add any actions & filters we may be using. This is where you'll probably be executing any custom functions that you add to this class. These are executed as soon as the class is intantianatied.  
-**Lines 33-39:** We use the singleton pattern to instantianate our classes, so this is necessary. Also requires line 8: `private static $instance;`  
-**Lines 44-52:** Enqueue our stylesheets and scripts.  
-**Lines 57-68:** Include any customizations that our shell requires to handle our twig template files.
+You can extend that class and create your own methods and functions.
