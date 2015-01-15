@@ -23,147 +23,131 @@ You can keep your `.twig` files in the root of your child theme, or a `/views` f
 
 ## Template hierarchy on the Maera theme:
 <table>
-	<th>
-		<td>Content Template</td>
-		<td>Sidebar Template</td>
-	</th>
-	<tr>
-		<th>Author Archives</th>
-		<td>
-
-*   `author-{nicename}.twig`
-*   `author-{ID}.twig`
-*   `author.twig`
-*   `archive.twig`
-*   `index.twig`
-		</td>
-		<td>
-
-*   `sidebar.twig`
-		</td>
-	</tr>
-	<tr>
-		<th>Category Archives</th>
-		<td>
-
-*   `category-{slug}.twig`
-*   `category-{ID}.twig`
-*   `category.twig`
-*   `archive.twig`
-*   `index.twig`
-		</td>
-		<td>
-
-*   `sidebar-category-{term_id}.twig`
-*   `sidebar-category.twig`
-*   `sidebar.twig`
-		</td>
-	</tr>
-	<tr>
-		<th>Custom Post Type Archives</th>
-		<td>
-
-*   `archive-{post_type}.twig`
-*   `archive.twig`
-*   `index.twig`
-		</td>
-		<td>
-
-*   `sidebar-archive-{post_type}.twig`
-*   `sidebar.twig`
-		</td>
-	</tr>
-	<tr>
-		<th>Custom Taxonomy Archives</th>
-		<td>
-
-*   `taxonomy-{term}.twig`
-*   `taxonomy-{taxonomy}.twig`
-*   `archive.twig`
-*   `index.twig`
-		</td>
-		<td>
-
-*   `sidebar-term-{term_id}.twig`
-*   `sidebar-taxonomy-{taxonomy}.twig`
-*   `sidebar-taxonomy.twig`
-*   `sidebar.twig`
-		</td>
-	</tr>
-	<tr>
-		<th>Date Archives</th>
-		<td>
-
-*   `date.twig`
-*   `archive.twig`
-*   `index.twig`
-		</td>
-		<td>
-
-*   `sidebar-date.twig`
-*   `sidebar.twig`
-		</td>
-	</tr>
-	<tr>
-		<th>Tag Archives</th>
-		<td>
-
-*   `tag-{slug}.twig`
-*   `tag-{ID}.twig`
-*   `tag.twig`
-*   `archive.twig`
-*   `index.twig`
-		</td>
-		<td>
-
-*   `sidebar-tag-{term_id}.twig`
-*   `sidebar-tag.twig`
-*   `sidebar.twig`
-		</td>
-	</tr>
-	<tr>
-		<th>Single Post</th>
-		<td>
-
-*   `single-post.twig`
-*   `single.twig`
-*   `index.twig`
-		</td>
-		<td>
-
-*   `sidebar-{post-ID}.twig`
-*   `sidebar-post.twig`
-*   `sidebar-single.twig`
-*   `sidebar.twig`
-		</td>
-	</tr>
-	<tr>
-		<th>Single Page</th>
-		<td>
-
-*   `page-{slug}.twig`
-*   `page-{ID}.twig`
-*   `page.twig`
-*   `index.twig`
-		</td>
-		<td>
-
-*   `sidebar-{post-ID}.twig`
-*   `sidebar-page.twig`
-*   `sidebar-single.twig`
-*   `sidebar.twig`
-		</td>
-	</tr>
+<th>
+<td>Content Template</td>
+<td>Sidebar Template</td>
+</th>
+<tr>
+<th>Author Archives</th>
+<td>
+`author-{nicename}.twig` 
+`author-{ID}.twig` 
+`author.twig` 
+`archive.twig` 
+`index.twig` 
+</td>
+<td>
+`sidebar.twig` 
+</td>
+</tr>
+<tr>
+<th>Category Archives</th>
+<td>
+`category-{slug}.twig` 
+`category-{ID}.twig` 
+`category.twig` 
+`archive.twig` 
+`index.twig` 
+</td>
+<td>
+`sidebar-category-{term_id}.twig` 
+`sidebar-category.twig` 
+`sidebar.twig` 
+</td>
+</tr>
+<tr>
+<th>Custom Post Type Archives</th>
+<td>
+`archive-{post_type}.twig` 
+`archive.twig` 
+`index.twig` 
+</td>
+<td>
+`sidebar-archive-{post_type}.twig` 
+`sidebar.twig` 
+</td>
+</tr>
+<tr>
+<th>Custom Taxonomy Archives</th>
+<td>
+`taxonomy-{term}.twig` 
+`taxonomy-{taxonomy}.twig` 
+`archive.twig` 
+`index.twig` 
+</td>
+<td>
+`sidebar-term-{term_id}.twig` 
+`sidebar-taxonomy-{taxonomy}.twig` 
+`sidebar-taxonomy.twig` 
+`sidebar.twig` 
+</td>
+</tr>
+<tr>
+<th>Date Archives</th>
+<td>
+`date.twig` 
+`archive.twig` 
+`index.twig` 
+</td>
+<td>
+`sidebar-date.twig` 
+`sidebar.twig` 
+</td>
+</tr>
+<tr>
+<th>Tag Archives</th>
+<td>
+`tag-{slug}.twig` 
+`tag-{ID}.twig` 
+`tag.twig` 
+`archive.twig` 
+`index.twig` 
+</td>
+<td>
+`sidebar-tag-{term_id}.twig` 
+`sidebar-tag.twig` 
+`sidebar.twig` 
+</td>
+</tr>
+<tr>
+<th>Single Post</th>
+<td>
+`single-post.twig` 
+`single.twig` 
+`index.twig` 
+</td>
+<td>
+`sidebar-{post-ID}.twig` 
+`sidebar-post.twig` 
+`sidebar-single.twig` 
+`sidebar.twig` 
+</td>
+</tr>
+<tr>
+<th>Single Page</th>
+<td>
+`page-{slug}.twig` 
+`page-{ID}.twig` 
+`page.twig` 
+`index.twig` 
+</td>
+<td>
+`sidebar-{post-ID}.twig` 
+`sidebar-page.twig` 
+`sidebar-single.twig` 
+`sidebar.twig` 
+</td>
+</tr>
 </table>
 
+## The stucture of a rendered page
 
-<h2>The stucture of a rendered page</h2>
-<p>We divided the pages in sub-files in ordet to make them more modular.
-You can see the usual workflow on the diagram below:</p>
-<img src="<?php echo get_template_directory_uri(); ?>/assets/images/page-structure.png" style="max-width: 100%;">
+We divided the pages in sub-files in ordet to make them more modular. 
+You can see the usual workflow on the diagram below:
 
-<h2>Post properties in twig files</h2>
-<pre>
+## Post properties in twig files
+
+```
 {{ post.ID }}                 // ID of the post
 {{ post.post_author }}        // ID of the post author
 {{ post.post_date }}          // timestamp in local time
@@ -186,4 +170,4 @@ You can see the usual workflow on the diagram below:</p>
 {{ post.comment_count }}      // number of comments
 {{ post.terms }}              // taxonomy terms
 {{ post.custom_field }}       // whatever custom field you've added (in the post_meta table)
-</pre>
+```
