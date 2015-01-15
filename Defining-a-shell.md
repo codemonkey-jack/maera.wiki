@@ -2,20 +2,6 @@ Maera makes it easy to create new shells.
 
 The recommended method to create a new shell is by writing a custom WordPress plugin.
 
-File structure of a shell plugin:
-
-```
-├── assets
-|   └── Stylesheets and scripts
-├── views
-|   └── shell-specific templates
-├── class-Maera_Example.php
-├── macros
-|   └── our macros files go here. You can see the available macros here:
-|       https://github.com/presscodes/maera/tree/master/views/macros
-└── shell.php
-```
-
 The first step will be to create our main plugin file. In this case we will call this file shell.php  
 It would be best if you could keep the same file structure in your own shells to ensure better consistency.
 
@@ -65,5 +51,3 @@ function maera_shell_example_include( $shells ) {
 add_filter( 'maera/shells/available', 'maera_shell_bootstrap_include' );
 ?>
 ```
-
-Next step: [[adding our shell macros|Shell Macros]].
